@@ -1,9 +1,0 @@
-#profile-title: Sasha Pravdorub
-#profile-update-interval: 12
-#No Usage Limit
-#No Time Limit
-
-vless://495fc127-32b1-4b73-ba18-29126da48c6d@cdefg.ru:443/?hiddify=1&fp=chrome&sni=cdefg.ru&security=tls&alpn=h2&type=xhttp&mode=auto&path=%2FW7zOJOTQO7PtLVMPygFptf&host=cdefg.ru&encryption=none#xhttp%20vless%20TLS%20H2%20%F0%9F%8E%AF%20Direct%20IP4%20
-hy2://495fc127-32b1-4b73-ba18-29126da48c6d@cdefg.ru:36099/?sni=cdefg.ru&obfs=salamander&obfs-password=goowyvtINtumhCyc4U#Hysteria2%20QUIC%20HC%20%F0%9F%8E%AF%20Direct%20IP4%20
-vless://495fc127-32b1-4b73-ba18-29126da48c6d@193.57.139.106:443/?hiddify=1&fp=chrome&sni=colo.net.uk&security=reality&pbk=s7GoBrwDfEc3nx5fg7ftQcLiQZ9Pu1rFQRGgirhXp30&sid=8588750141&type=xhttp&mode=auto&path=%2FW7zOJOTQO7PtLVMPygFptf&host=colo.net.uk&encryption=none#xhttp%20vless%20TLS%20H2%20%F0%9F%8E%AD%20Reality%20IP4%20
-vless://495fc127-32b1-4b73-ba18-29126da48c6d@193.57.139.106:443/?hiddify=1&fp=chrome&sni=colo.net.uk&security=reality&pbk=s7GoBrwDfEc3nx5fg7ftQcLiQZ9Pu1rFQRGgirhXp30&sid=8588750141&type=tcp&headerType=none&flow=xtls-rprx-vision&encryption=none#raw%20vless%20REALITY%20%F0%9F%8E%AD%20Reality%20IP4%20
