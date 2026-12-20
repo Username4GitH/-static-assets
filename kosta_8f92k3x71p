@@ -1,4 +1,4 @@
-#profile-title: Finland VPN
+#profile-title: 🐌 Ulitka_Turbo
 #profile-update-interval: 12
 
 vless://f7e2aba6-eb70-42d3-948a-0e82f69c7b1f@cdefg.ru:443/?hiddify=1&fp=chrome&sni=cdefg.ru&security=tls&alpn=h2&type=xhttp&mode=auto&path=%2FW7zOJOTQO7PtLVMPygFptf&host=cdefg.ru&encryption=none#xhttp%20vless%20TLS%20H2%20%E2%9A%A1%20IP4%20
